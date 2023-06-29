@@ -54,8 +54,10 @@ Place the TL072 Op Amp into the socket.
 
 Temporarily place the front panel in place to help ensure these are in the correct orientation, add a piece of masking tape to hold the panel in place, then carefully turn the board over and solder.
 
+LEDs and Potentiometers
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0186.JPG)
 
+TL072 Op Amp
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0187.JPG)
 
 ### Step 10:
@@ -63,6 +65,18 @@ Place the front panel back on and use it to adjust how far out the LEDs extend f
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
 ### Step 11: 
+xxxxxx
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+
+### Step 12: 
+xxxxxx
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+
+### Step 13: 
+xxxxxx
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+
+### Step 14: 
 xxxxxx
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
