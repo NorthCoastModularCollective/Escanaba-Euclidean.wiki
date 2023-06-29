@@ -6,5 +6,21 @@ For a complete list of the parts needed for this build, consult the [NEED TO UPD
 
 ### Step 1: Resistors
 
-Add the two 470K resistors. 
+Add the eight(8) resistors. Refer to panel for placement.
+
+
+### Step 2: 
+
+
+### Step 3: 
+
+
+### Step 4: 
+
+
+
+
+
+
+
 
