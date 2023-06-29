@@ -7,7 +7,7 @@ For a complete list of the parts needed for this build, consult the [NEED TO UPD
 ### Step 1: Resistors
 
 Add the eight(8) resistors. Refer to panel for placement.
-![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0177.JPG)
 
 ### Step 2: Diodes
 xxxxxx
