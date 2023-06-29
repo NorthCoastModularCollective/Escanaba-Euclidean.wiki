@@ -18,23 +18,32 @@ Add the eight(8) resistors. Refer to panel for placement.
 Add the four(4) diodes.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0178.JPG)
 
-### Step 4: Ceramic Capacitors
+### Step 4: Capacitors (Ceramic)
 Add the two(2) ceramic capacitors.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0180.JPG)
 
 ### Step 5: IC Sockets
 Add the two(2) IC Sockets. Note that the sockets for the AT Tiny and the Op Amp sockets are on opposite sides of the board. Place according to polarity.
+
 AT Tiny socket placement.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0181.JPG)
 
 Op Amp socket placement.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0182.JPG)
 
-### Step 6: 
+### Step 6: Capacitor (Electrolytic)
+Add the one(1) capacitor (electrolytic).
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0183.JPG)
+
+### Step 7: 
 xxxxxx
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
-### Step 6: 
+### Step 8: 
+xxxxxx
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+
+### Step 9: 
 xxxxxx
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
