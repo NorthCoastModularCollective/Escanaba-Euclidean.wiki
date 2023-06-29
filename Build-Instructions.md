@@ -57,7 +57,7 @@ Temporarily place the front panel in place to help ensure these are in the corre
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
 ### Step 10:
-xxxxxx
+Place the front panel back on and use it to adjust how far out the LEDs extend from the board. You may wish to have the LEDs slightly below the panel, flush with the panel, or you may wish the LEDs to stick out through the panel - it is entirely up to your taste. Once the LEDs are in the desired location, solder them in place.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
 ### Step 11: 
