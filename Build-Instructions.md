@@ -7,7 +7,7 @@ For a complete list of the parts needed for this build, consult the [NEED TO UPD
 ### Step 1: SMD Voltage Regulator
 
 Add the one (1) STMicro LDO Voltage Regulator. 
-![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0178.JPG)
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0179.JPG)
 
 ### Step 2: Resistors
 
@@ -16,7 +16,7 @@ Add the eight(8) resistors. Refer to panel for placement.
 
 ### Step 3: Diodes
 Add the four(4) diodes.
-![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0179.JPG)
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0178.JPG)
 
 ### Step 4: Ceramic Capacitors
 Add the two(2) ceramic capacitors.
