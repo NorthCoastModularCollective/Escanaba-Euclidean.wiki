@@ -31,17 +31,17 @@ AT Tiny socket placement.
 Op Amp socket placement.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0182.JPG)
 
-### Step 6: Capacitor (Electrolytic)
+### Step 6: Capacitors (Electrolytic)
 Add the one(1) capacitor (electrolytic).
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0183.JPG)
 
-### Step 7: 
-xxxxxx
-![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+### Step 7: NPN Transistors
+Add the two(2) NPN transistors.
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0184.JPG)
 
-### Step 8: 
-xxxxxx
-![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
+### Step 8: Power Header
+Add the one(1) power header. Ensure placement is flat.
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0185.JPG)
 
 ### Step 9: 
 xxxxxx
