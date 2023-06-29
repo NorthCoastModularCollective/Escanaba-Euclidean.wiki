@@ -43,11 +43,20 @@ Add the two(2) NPN transistors.
 Add the one(1) power header. Ensure placement is flat.
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_0185.JPG)
 
-### Step 9: 
+### Step 9: LEDs, Jacks, and Potentiometers
+Add the LEDs. Note the polarity.
+
 Add the two (2) jacks. Note that the neutral ground pins are next to each other and it is ok if they bridge during soldering.
+
+Add the four(4) potentiometers. The detented potentiometers goes at the top.
+
+Place the TL072 Op Amp into the socket.
+
+Temporarily place the front panel in place to help ensure these are in the correct orientation, add a piece of masking tape to hold the panel in place, then carefully turn the board over and solder.
+
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
-### Step 10: 
+### Step 10:
 xxxxxx
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Escanaba-Euclidean/master/build_guide/IMG_xxxx.JPG)
 
